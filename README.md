@@ -6,6 +6,16 @@ This folder contains Python scripts that verify the formulas and calculations
 from the Superfluid Bubble Universe theory papers. Each script tests a
 specific calculation and prints whether the result checks out.
 
+Researcher page: https://muse.ai/s/researcher-page-xyxi6xpxg0q6f9g/Pun0q-2syetidiDebNEPpoLdsUUaMtOjnmYcmFxa-aE
+
+One-page summary: SUMMARY.md and one-page-summary.pdf
+
+Main paper: https://zenodo.org/records/24525538
+
+Boundary test: https://zenodo.org/records/24760586
+
+New boundary scripts: gravity_rho_test.py, magnetic_polarization_test.py, edge_warp_coefficient_test.py. Lean files: DensitySectors.lean and ParallelChannels.lean.
+
 ## Scripts
 
 ### 1. `desi_chi_squared.py`
